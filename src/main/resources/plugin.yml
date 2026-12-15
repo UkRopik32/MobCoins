@@ -1,0 +1,18 @@
+name: MobCoins
+version: 2.2.0
+main: ru.example.mobcoins.MobCoins
+api-version: '1.21.11'
+softdepend: [Vault]
+author: Example
+description: Мобы дропают мешки с монетами и Asur; подбор зачисляет всё на баланс.
+
+commands:
+  asur:
+    description: Управление валютой Asur
+    usage: /asur [balance|give|take|set] ...
+    aliases: [asurs]
+
+permissions:
+  mobcoins.admin:
+    description: Админ-команды Asur (give/take/set)
+    default: op
