@@ -1,7 +1,7 @@
 name: MobCoins
 version: 2.2.0
 main: ru.example.mobcoins.MobCoins
-api-version: '1.21.11'
+api-version: '1.21'
 softdepend: [Vault]
 author: Example
 description: Мобы дропают мешки с монетами и Asur; подбор зачисляет всё на баланс.
